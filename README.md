@@ -55,6 +55,7 @@ Code: University, practice, and professional projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| [**persian-sentiment-analysis**](https://github.com/hcteai/persian-sentiment-analysis) | Persian sentiment analysis, end to end | `Python` `scikit-learn` `FastAPI` |
 | [**persian-university-website**](https://github.com/hcteai/persian-university-website) | Persian RTL university website | `HTML` `CSS` |
 | [**bank-account-app**](https://github.com/hcteai/bank-account-app) | Bank account application | `Java` `Maven` `OOP` |
 | [**notes-groups-service**](https://github.com/hcteai/notes-groups-service) | Notes & groups service with layered architecture | `Python` `SQLAlchemy` `Alembic` `PostgreSQL` |
