@@ -3,7 +3,7 @@
 # 💙 Hasti
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=1E6FDB&center=true&vCenter=true&width=680&lines=Computer+Science+Student+%40+Shiraz+University;Building+small+things+with+code;Learning+every+day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=1E6FDB&center=true&vCenter=true&width=680&lines=Computer+Science+Student" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -18,12 +18,11 @@
 
 ### 🌌 About Me
 
-Computer Science student at Shiraz University, building university, practice, and professional projects. Outside code, I paint in blue — [@hcteart](https://www.instagram.com/hcteart/).
+Computer Science student at Shiraz University, building university, practice, and professional projects.
 
 ```yaml
 Name: Hasti
 University: Shiraz University — Computer Science
-Signature Color: Blue 💙
 Code: University, practice, and professional projects
 ```
 
