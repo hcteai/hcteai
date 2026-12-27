@@ -4,7 +4,7 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 **Computer Science** student at Yasuj University
+- 🎓 **Computer Science** student at Shiraz University
 - 🎨 **Oil painter** behind [@hcteart](https://www.instagram.com/hcteart/) — eyes, classical paintings, and unfinished letters
 - 💙 Signature color: **blue**. In code and on canvas.
 - 🌱 Currently learning and building university, practice, and professional projects
