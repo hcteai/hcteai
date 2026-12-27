@@ -7,7 +7,6 @@
 </a>
 
 <p align="center">
-  <a href="https://www.instagram.com/hcteart/"><img src="https://img.shields.io/badge/Instagram-%40hcteart-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://t.me/hcteai"><img src="https://img.shields.io/badge/Telegram-%40hcteai-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://github.com/hcteai"><img src="https://img.shields.io/badge/GitHub-hcteai-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
