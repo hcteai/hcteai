@@ -1,9 +1,9 @@
 <div align="center">
 
-#  Hasti
+# 💙 Hasti
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=1E6FDB&center=true&vCenter=true&width=680&lines=Computer+Science+Student;Building+small+things+with+code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=1E6FDB&center=true&vCenter=true&width=680&lines=Computer+Science+Student+%40+Shiraz+University;Building+small+things+with+code;Learning+every+day" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -18,11 +18,12 @@
 
 ### 🌌 About Me
 
-Computer Science student at Shiraz University, building university, practice, and professional projects.
+Computer Science student at Shiraz University, building university, practice, and professional projects. Outside code, I paint in blue — [@hcteart](https://www.instagram.com/hcteart/).
 
 ```yaml
 Name: Hasti
 University: Shiraz University — Computer Science
+Signature Color: Blue 💙
 Code: University, practice, and professional projects
 ```
 
@@ -54,10 +55,10 @@ Code: University, practice, and professional projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Web-project**](https://github.com/hcteai/Web-project) | Persian RTL university website | `HTML` `CSS` |
-| [**bank-account-_-project**](https://github.com/hcteai/bank-account-_-project) | Bank account application | `Java` `Maven` `OOP` |
-| [**class_project**](https://github.com/hcteai/class_project) | Notes & groups service with layered architecture | `Python` `SQLAlchemy` `Alembic` `PostgreSQL` |
-| [**full_adder-project-for-uni**](https://github.com/hcteai/full_adder-project-for-uni) | Digital logic full adder | `Vivado` `Digital Logic` |
+| [**persian-university-website**](https://github.com/hcteai/persian-university-website) | Persian RTL university website | `HTML` `CSS` |
+| [**bank-account-app**](https://github.com/hcteai/bank-account-app) | Bank account application | `Java` `Maven` `OOP` |
+| [**notes-groups-service**](https://github.com/hcteai/notes-groups-service) | Notes & groups service with layered architecture | `Python` `SQLAlchemy` `Alembic` `PostgreSQL` |
+| [**full-adder-vivado**](https://github.com/hcteai/full-adder-vivado) | Digital logic full adder | `Vivado` `Digital Logic` |
 
 ---
 
