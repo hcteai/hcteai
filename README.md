@@ -15,7 +15,7 @@
 
 ---
 
-### 🌌 About Me
+### About Me
 
 Computer Science student at Shiraz University, building university, practice, and professional projects.
 
@@ -27,7 +27,7 @@ Code: University, practice, and professional projects
 
 ---
 
-### 🛠️ Skills & Technologies
+### Skills & Technologies
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
@@ -49,7 +49,7 @@ Code: University, practice, and professional projects
 
 ---
 
-### 📌 Featured Projects
+### Featured Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
@@ -61,7 +61,7 @@ Code: University, practice, and professional projects
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=hcteai&show_icons=true&theme=tokyonight" alt="Hasti's GitHub Stats" width="48%" />
